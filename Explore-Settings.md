@@ -1,0 +1,1 @@
+Main settings can be opened via the left side of the WordPress dashboard Pagex -> Settings or from front-end from admin top bar by simply clicking on the top level menu "Pagex Builder"
