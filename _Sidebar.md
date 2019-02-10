@@ -12,3 +12,4 @@
 
 **Elements**
 * [Form](https://github.com/komarovartem/pagex/wiki/Form)
+* [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
