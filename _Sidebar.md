@@ -1,3 +1,4 @@
 **Getting Started**
 * [Main Settings](https://github.com/komarovartem/pagex/wiki/Main-Settings)
 * [Theme Templates](https://github.com/komarovartem/pagex/wiki/Theme-Templates)
+* [Excerpt Templates](https://github.com/komarovartem/pagex/wiki/Excerpt-Templates)
