@@ -3,7 +3,7 @@ Basic elements are sections, containers, rows, and columns. Since Pagex is fully
 Bootstrap is a mobile-first framework which makes Pagex also mobile first. That means all settings you are editing in elements will be added for all devices then if you need to specify a different setting for tablets you switch to tablet media query option and set different settings. Now mobiles are gonna have one option and tablets another option and all other viewports which are bigger that tablet are going to inherit tablet options. 
 
 
-### Sections
+### Section
 Section by default have viewport width (if no it means theme template which is applied for current page has a container which is not set as full width) 
 
 Sections can be set with an absolute or fixed position. This option will be useful mostly for header layouts but also it can be applied for custom pages with Pagex Blank Template which do not have default header and footer layouts.
@@ -11,7 +11,7 @@ Sections can be set with an absolute or fixed position. This option will be usef
 Also, you can set top and bottom dividers. Dividers are SVG graphics some of them can be resized some of them must keep initial proportion to prevent deformation of SVG pattern.
 
 
-### Containers
+### Container
 The container has only one option which allows adding a full-width class. Remember that container still have its initial predefined CSS padding.
  
 
