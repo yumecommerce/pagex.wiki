@@ -3,3 +3,6 @@
 * [Theme Templates](https://github.com/komarovartem/pagex/wiki/Theme-Templates)
 * [Excerpt Templates](https://github.com/komarovartem/pagex/wiki/Excerpt-Templates)
 * [Layout Builder](https://github.com/komarovartem/pagex/wiki/Layout-Builder)
+
+**Builder Editor**
+* [Builder Settings](https://github.com/komarovartem/pagex/wiki/Builder-Settings)
