@@ -1,0 +1,1 @@
+In layout builder, you creating custom layouts for any type of use. It can be a contact form which you then add to your pages. Also Header, Footer, Coming Soon, 404 layouts are also creating via Layout Builder.
