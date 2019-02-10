@@ -1,0 +1,3 @@
+For archive pages in Posts Loop element, you need to specify the layout of Excerpt. The excerpt is a preview for of post for the archive pages. An excerpt can be added via the Excerpt Template page in the Pagex menu. You need to use back-end builder to create an Excerpt layout but you will have a nice generated preview for any of your changes. 
+
+You can specify post type for preview or setup post ID to preview specific post. It might be helpful when you are creating or modified layout for products since some products can have lots of additional design elements like sale label, different add to cart button text and etc.
