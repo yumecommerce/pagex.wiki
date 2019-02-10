@@ -10,5 +10,5 @@
 * [Design Tab](https://github.com/komarovartem/pagex/wiki/Design-Tab)
 * [Advanced Tab](https://github.com/komarovartem/pagex/wiki/Advanced-Tab)
 
-** Elements**
+**Elements**
 * [Form](https://github.com/komarovartem/pagex/wiki/Form)
