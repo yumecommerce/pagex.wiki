@@ -6,3 +6,4 @@
 
 **Builder Editor**
 * [Builder Settings](https://github.com/komarovartem/pagex/wiki/Builder-Settings)
+* [Basic Elements](https://github.com/komarovartem/pagex/wiki/Basic-Elements)
