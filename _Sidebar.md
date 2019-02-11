@@ -16,4 +16,5 @@
 * [Google Maps](https://github.com/komarovartem/pagex/wiki/Google-Maps)
 * [Icon](https://github.com/komarovartem/pagex/wiki/Icon)
 * [Nav Menu](https://github.com/komarovartem/pagex/wiki/Nav-Menu)
+* [Posts](https://github.com/komarovartem/pagex/wiki/Posts)
 * [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
