@@ -13,3 +13,4 @@
 **Elements**
 * [Form](https://github.com/komarovartem/pagex/wiki/Form)
 * [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
+* [Google Maps](https://github.com/komarovartem/pagex/wiki/Google-Maps)
