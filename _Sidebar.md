@@ -11,6 +11,8 @@
 * [Advanced Tab](https://github.com/komarovartem/pagex/wiki/Advanced-Tab)
 
 **Elements**
+* [Button](https://github.com/komarovartem/pagex/wiki/Button)
 * [Form](https://github.com/komarovartem/pagex/wiki/Form)
-* [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
 * [Google Maps](https://github.com/komarovartem/pagex/wiki/Google-Maps)
+* [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
+
