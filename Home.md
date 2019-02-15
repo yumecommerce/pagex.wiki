@@ -5,4 +5,4 @@ This video tutorial covers all main settings of basic elements and builder edito
 ***
 
 
-[![Pagex Tutorial](https://github.com/komarovartem/pagex/raw/master/.github/ytlinkimg.png)](http://www.youtube.com/watch?v=KioGkUhfy04)
+[![Pagex Tutorial](https://github.com/komarovartem/pagex/raw/master/.github/ytlinkimg.png)](https://www.youtube.com/watch?v=W17WYxoQ3T8)
