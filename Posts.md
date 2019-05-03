@@ -13,4 +13,4 @@ Posts can be shown as
 * **Masonry**\
   Posts will be displayed with a masonry style 
 * **Slider**\
-  You can easily display any Posts element as a slider with custom design and etc.
+  You can easily display any Posts element as a slider with a custom design. All sliders have the same controls so to configure your slider for posts you can use [Slider Docs](https://github.com/yumecommerce/pagex/wiki/Slider)
