@@ -18,3 +18,4 @@
 * [Nav Menu](https://github.com/komarovartem/pagex/wiki/Nav-Menu)
 * [Posts](https://github.com/komarovartem/pagex/wiki/Posts)
 * [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
+* [Tabs](https://github.com/komarovartem/pagex/wiki/Tabs)
