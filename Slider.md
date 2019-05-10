@@ -4,14 +4,3 @@ Inner Row inside a slide has no additional styles so you have full control over 
 
 **Entrance animation**\
 If there is an element inside Inner Row slide with entrance animation it will be triggered each time when slide becomes visible. Note that it will work only if you have one slide per view.
-
-**Separate control**\
-The slider can have separate navigation buttons. And you can do it simply by applying additional attributes. First of all, you need to add a CSS ID to a slider element so we can trigger it later. Then add buttons or any elements with link attribute. Then in a link attribute Onclick add 
-```
-pagexSlider.prev("SLIDER_ID")
-```
- to trigger previous slide navigation and 
-```
-pagexSlider.next("SLIDER_ID")
-``` 
-for next slide navigation.
