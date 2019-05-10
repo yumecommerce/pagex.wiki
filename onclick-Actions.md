@@ -8,6 +8,8 @@ You can switch tabs outside of the element container.
 
 `pagexTabs.goto('selector', index)`
 
+When the tab is switch by separate `onclick` action, a special CSS class `tab-TABS_ELEMENT_ID-active` will be added to a trigger element so you could style it separately for the active and nonactive state.
+
 
 ## Slider
 For slider element `selector` also can be set as string `'next'` and `'prev'` to slide element back and forse.
