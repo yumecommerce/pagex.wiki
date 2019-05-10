@@ -21,4 +21,4 @@
 * [Tabs](https://github.com/komarovartem/pagex/wiki/Tabs)
 
 **Snippets**
-* [Tabs](https://github.com/komarovartem/pagex/wiki/onclick-Actions)
+* [onclick Actions](https://github.com/komarovartem/pagex/wiki/onclick-Actions)
