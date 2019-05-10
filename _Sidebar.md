@@ -19,3 +19,6 @@
 * [Posts](https://github.com/komarovartem/pagex/wiki/Posts)
 * [Slider](https://github.com/komarovartem/pagex/wiki/Slider)
 * [Tabs](https://github.com/komarovartem/pagex/wiki/Tabs)
+
+**Snippets**
+* [Tabs](https://github.com/komarovartem/pagex/wiki/onclick-Actions)
