@@ -12,6 +12,7 @@
 
 **Elements**
 * [Button](https://github.com/komarovartem/pagex/wiki/Button)
+* [Counter](https://github.com/komarovartem/pagex/wiki/Counter)
 * [Form](https://github.com/komarovartem/pagex/wiki/Form)
 * [Google Maps](https://github.com/komarovartem/pagex/wiki/Google-Maps)
 * [Icon](https://github.com/komarovartem/pagex/wiki/Icon)
